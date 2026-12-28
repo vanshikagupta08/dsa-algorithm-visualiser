@@ -1,0 +1,20 @@
+{
+  "name": "dsa-algorithm-visualizer",
+  "version": "1.0.0",
+  "description": "Interactive Data Structures and Algorithms Visualizer with step-by-step playback, pseudocode highlighting, and complexity analysis.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/**/*.test.js",
+    "start": "node scripts/serve.js"
+  },
+  "keywords": [
+    "dsa",
+    "algorithms",
+    "visualizer",
+    "sorting",
+    "pathfinding",
+    "data-structures"
+  ],
+  "author": "Vanshika Gupta <https://github.com/vanshikagupta08>",
+  "license": "MIT"
+}
