@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DSA Algorithm Visualizer</title>
+  <link rel="stylesheet" href="./src/styles/main.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <h1>DSA Algorithm Visualizer</h1>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-tab="sorting">Sorting</button>
+      <button class="tab" data-tab="searching">Searching</button>
+      <button class="tab" data-tab="pathfinding">Pathfinding</button>
+      <button class="tab" data-tab="ds">Data Structures</button>
+    </nav>
+    <button id="themeToggle" class="btn btn-ghost" title="Toggle theme">Theme</button>
+  </header>
+
+  <main class="layout">
+    <section class="panel controls-panel">
+      <div id="controlsContainer"></div>
+    </section>
+
+    <section class="panel stage-panel">
+      <div id="stageContainer" class="stage"></div>
+    </section>
+
+    <aside class="panel info-panel">
+      <h2>Complexity &amp; Pseudocode</h2>
+      <div id="complexityContainer" class="complexity-grid"></div>
+      <div class="metrics" id="metricsContainer"></div>
+      <pre id="pseudocodeContainer" class="pseudocode"></pre>
+    </aside>
+  </main>
+
+  <script type="module" src="./src/ui/app.js"></script>
+</body>
+</html>
